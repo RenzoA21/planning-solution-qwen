@@ -244,7 +244,7 @@ def _estimate_tokens(n_actions):
     return max(48, min(220, n_actions * 9 + 24))
 
 
-LLM_MAX_LEN = 999
+LLM_MAX_LEN = 8
 
 
 class AssemblyAgent:
